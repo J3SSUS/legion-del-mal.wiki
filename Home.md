@@ -5,4 +5,4 @@ Lorem Ipsus
 
 ## Subtítulo
 
-Ir aquí para [text](url)
+Ir aquí para [el contacto](https://github.com/J3SSUS/legion-del-mal/wiki/Contact#contact-page)
